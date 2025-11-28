@@ -33,3 +33,5 @@ flutter:
         pluginClass: FlutterFGBGPlugin
       ios:
         pluginClass: FlutterFGBGPlugin
+      ohos:
+        pluginClass: FlutterFGBGPlugin
